@@ -1,0 +1,38 @@
+{
+  "base": "https://urbantorque.github.io/fluff-rush-play/",
+  "browser": "141.0.7390.37",
+  "arms": [
+    {
+      "arm": "a",
+      "previous": null,
+      "edition": "basic",
+      "level": "L1",
+      "gate": 805,
+      "figDistance": 1520
+    },
+    {
+      "arm": "b",
+      "previous": null,
+      "edition": "basic",
+      "level": "L1",
+      "gate": 805,
+      "figDistance": 1060
+    },
+    {
+      "arm": "a",
+      "previous": "a",
+      "edition": "basic",
+      "level": "L1",
+      "gate": 805,
+      "figDistance": 1520
+    },
+    {
+      "arm": "b",
+      "previous": "b",
+      "edition": "basic",
+      "level": "L1",
+      "gate": 805,
+      "figDistance": 1060
+    }
+  ]
+}

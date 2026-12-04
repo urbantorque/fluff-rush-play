@@ -1,0 +1,120 @@
+{
+  "browser": "158.0.8127.108",
+  "method": "Installed Chrome, native clock, 393×659 touch emulation, two reported cores, Auto quality. Autopilot approaches the last two-lane gate. Touch takes over before the gate on a 4× slowed CPU. The CPU limit applies from navigation through the whole road, in three paired repetitions with alternating build order.",
+  "runs": [
+    {
+      "name": "control",
+      "trial": 1,
+      "filmed": false,
+      "initialX": -75,
+      "chosenLane": 1,
+      "gateIndex": 10,
+      "count": 16666,
+      "secondsToGate": 1.8207142857133294,
+      "quality": "auto",
+      "dprAtGate": 1.5,
+      "low": true,
+      "actualLane": 1,
+      "gateOperation": {
+        "op": "+",
+        "v": 800
+      },
+      "responseMs": 6
+    },
+    {
+      "name": "basic",
+      "trial": 1,
+      "filmed": false,
+      "initialX": -75,
+      "chosenLane": 1,
+      "gateIndex": 10,
+      "count": 16666,
+      "secondsToGate": 1.8290476190466662,
+      "quality": "auto",
+      "dprAtGate": 1.5,
+      "low": true,
+      "actualLane": 1,
+      "gateOperation": {
+        "op": "+",
+        "v": 800
+      },
+      "responseMs": 9
+    },
+    {
+      "name": "basic",
+      "trial": 2,
+      "filmed": false,
+      "initialX": -75,
+      "chosenLane": 1,
+      "gateIndex": 10,
+      "count": 15466,
+      "secondsToGate": 1.7873809523799822,
+      "quality": "auto",
+      "dprAtGate": 1.5,
+      "low": true,
+      "actualLane": 1,
+      "gateOperation": {
+        "op": "+",
+        "v": 800
+      },
+      "responseMs": 6
+    },
+    {
+      "name": "control",
+      "trial": 2,
+      "filmed": false,
+      "initialX": -75,
+      "chosenLane": 1,
+      "gateIndex": 10,
+      "count": 16666,
+      "secondsToGate": 1.837380952380003,
+      "quality": "auto",
+      "dprAtGate": 1.5,
+      "low": true,
+      "actualLane": 1,
+      "gateOperation": {
+        "op": "+",
+        "v": 800
+      },
+      "responseMs": 8
+    },
+    {
+      "name": "control",
+      "trial": 3,
+      "filmed": false,
+      "initialX": -75,
+      "chosenLane": 1,
+      "gateIndex": 10,
+      "count": 16666,
+      "secondsToGate": 1.8457142857133397,
+      "quality": "auto",
+      "dprAtGate": 1.5,
+      "low": true,
+      "actualLane": 1,
+      "gateOperation": {
+        "op": "+",
+        "v": 800
+      },
+      "responseMs": 10
+    },
+    {
+      "name": "basic",
+      "trial": 3,
+      "filmed": false,
+      "initialX": -75,
+      "chosenLane": 1,
+      "gateIndex": 10,
+      "count": 16666,
+      "secondsToGate": 1.8290476190466662,
+      "quality": "auto",
+      "dprAtGate": 1.5,
+      "low": true,
+      "actualLane": 1,
+      "gateOperation": {
+        "op": "+",
+        "v": 800
+      },
+      "responseMs": 9
+    }
+  ]
+}

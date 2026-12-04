@@ -1,0 +1,65 @@
+{
+  "method": "Archived earned save loaded once in the submitted Basic build, then reopened in the candidate on the same origin. Separate seeded dock for the unlocked-road and pause checks.",
+  "errors": [],
+  "before": {
+    "petals": 7682,
+    "bakery": 1,
+    "closet": {
+      "owned": [
+        "beret",
+        "dandelion",
+        "lanterncap",
+        "sprinkle",
+        "snowflake",
+        "rainbow",
+        "woolbeanie",
+        "bonnet",
+        "rainhood"
+      ],
+      "hat": "rainhood",
+      "style": "sunflower",
+      "trail": null
+    },
+    "stars": 1,
+    "best": 120,
+    "dock": null,
+    "leaders": [
+      "pip",
+      "tambo",
+      "otto",
+      "wren",
+      "suki"
+    ]
+  },
+  "after": {
+    "petals": 7682,
+    "bakery": 1,
+    "closet": {
+      "owned": [
+        "beret",
+        "dandelion",
+        "lanterncap",
+        "sprinkle",
+        "snowflake",
+        "rainbow",
+        "woolbeanie",
+        "bonnet",
+        "rainhood"
+      ],
+      "hat": "rainhood",
+      "style": "sunflower",
+      "trail": null
+    },
+    "stars": 1,
+    "best": 120,
+    "dock": null,
+    "leaders": [
+      "pip",
+      "tambo",
+      "otto",
+      "wren",
+      "suki"
+    ]
+  },
+  "destination": "L9"
+}

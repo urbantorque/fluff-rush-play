@@ -1,0 +1,81 @@
+{
+  "kind": "fork",
+  "label": "final",
+  "input": "keyboard",
+  "route": "right",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "browser": "141.0.7390.37",
+  "method": "Scripted native events, normal-speed game clock. Dock only uses autopilot for the campaign approach and finish.",
+  "events": [
+    {
+      "event": "Wake",
+      "seconds": 1.336,
+      "x": 0,
+      "d": 0,
+      "count": 1,
+      "fig": 0,
+      "rows": [],
+      "level": "L1"
+    },
+    {
+      "event": "First gate",
+      "seconds": 5.974,
+      "x": 132,
+      "d": 819,
+      "count": 10,
+      "fig": 0,
+      "rows": [
+        5
+      ],
+      "level": "L1"
+    },
+    {
+      "event": "Passed Fig",
+      "seconds": 7.407,
+      "x": 132,
+      "d": 1144,
+      "count": 13,
+      "fig": 0,
+      "rows": [
+        5
+      ],
+      "level": "L1"
+    },
+    {
+      "event": "Road settled",
+      "seconds": 25.793,
+      "petals": 185,
+      "bakery": 0,
+      "hat": null,
+      "owned": [],
+      "leaders": [
+        "pip"
+      ],
+      "first": 3
+    },
+    {
+      "event": "Reopened settled save without a second payout",
+      "seconds": 27.605,
+      "petals": 185
+    },
+    {
+      "event": "Bakery purchase survives reload",
+      "seconds": 29.32,
+      "petals": 85,
+      "bakery": 1,
+      "hat": null,
+      "owned": [
+        "beret"
+      ],
+      "leaders": [
+        "pip"
+      ],
+      "first": 3
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

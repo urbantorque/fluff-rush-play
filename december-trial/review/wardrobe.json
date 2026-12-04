@@ -1,0 +1,47 @@
+{
+  "method": "CrazyGames production ZIP contents with the official local SDK and Data module. Real menu and fitting-room inputs in isolated Chromium contexts. Each seed is applied only once, then ordinary reloads check persistence. These are functional checks.",
+  "runs": [
+    {
+      "kind": "Earned 7,682-Petal save on emulated touch",
+      "start": 7682,
+      "ferryman": {
+        "petals": 5282,
+        "hat": "rivercoat",
+        "owned": [
+          "rivercoat"
+        ],
+        "pin": "wardrobe:pattern:auroramantle"
+      },
+      "reopened": {
+        "petals": 5282,
+        "hat": "rivercoat",
+        "owned": [
+          "rivercoat"
+        ],
+        "pin": "wardrobe:pattern:auroramantle"
+      }
+    },
+    {
+      "kind": "Synthetic exact-price desktop boundary",
+      "start": 9600,
+      "ferryman": {
+        "petals": 7200,
+        "hat": "rivercoat",
+        "owned": [
+          "rivercoat"
+        ],
+        "pin": "wardrobe:pattern:auroramantle"
+      },
+      "reopened": {
+        "petals": 0,
+        "hat": "auroramantle",
+        "owned": [
+          "rivercoat",
+          "auroramantle"
+        ],
+        "pin": null
+      }
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,166 @@
+{
+  "label": "december",
+  "browser": "141.0.7390.37",
+  "method": "Fresh browser contexts, ordinary navigation and input, unmodified clock, no autopilot. Phone is emulated.",
+  "runs": [
+    {
+      "device": "touch",
+      "viewport": {
+        "width": 393,
+        "height": 852
+      },
+      "events": [
+        {
+          "action": "Fresh entry ready",
+          "elapsedMs": 17311,
+          "navigationMs": 17317,
+          "sdk": true
+        },
+        {
+          "action": "Woke Pip",
+          "elapsedMs": 25488,
+          "navigationMs": 25504
+        },
+        {
+          "action": "Steered right",
+          "elapsedMs": 27883,
+          "navigationMs": 28010,
+          "before": 0,
+          "after": 132
+        },
+        {
+          "action": "First gate",
+          "elapsedMs": 30260,
+          "navigationMs": 30286,
+          "rows": [
+            {
+              "op": "+",
+              "v": 5
+            }
+          ]
+        },
+        {
+          "action": "Road result",
+          "elapsedMs": 50003,
+          "navigationMs": 50003,
+          "save": {
+            "stars": 3,
+            "petals": 185,
+            "bakery": 0
+          }
+        },
+        {
+          "action": "Reloaded after Bakery purchase",
+          "elapsedMs": 53403,
+          "navigationMs": 1138,
+          "save": {
+            "stars": 3,
+            "petals": 85,
+            "bakery": 1
+          }
+        }
+      ],
+      "checks": {
+        "respectsReducedMotion": true,
+        "dragMovedRight": true,
+        "cleared": true,
+        "bakeryAndWalletSurvived": true,
+        "townFits852": true,
+        "townFits320": true,
+        "noPageScroll": true
+      },
+      "hosts": [
+        "127.0.0.1",
+        "sdk.crazygames.com"
+      ],
+      "errors": [],
+      "sdkAtResult": {
+        "available": true,
+        "dataSave": false
+      }
+    },
+    {
+      "device": "desktop",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "events": [
+        {
+          "action": "Fresh entry ready",
+          "elapsedMs": 657,
+          "navigationMs": 657,
+          "sdk": false
+        },
+        {
+          "action": "Woke Pip",
+          "elapsedMs": 1554,
+          "navigationMs": 1553
+        },
+        {
+          "action": "Steered right",
+          "elapsedMs": 3178,
+          "navigationMs": 3201,
+          "before": 0,
+          "after": 132
+        },
+        {
+          "action": "First gate",
+          "elapsedMs": 6143,
+          "navigationMs": 6169,
+          "rows": [
+            {
+              "op": "+",
+              "v": 5
+            }
+          ]
+        },
+        {
+          "action": "Paused and resumed by keyboard",
+          "elapsedMs": 6473,
+          "navigationMs": 6494
+        },
+        {
+          "action": "Road result",
+          "elapsedMs": 24546,
+          "navigationMs": 24564,
+          "save": {
+            "stars": 2,
+            "petals": 150,
+            "bakery": 0
+          }
+        },
+        {
+          "action": "Reloaded after Bakery purchase",
+          "elapsedMs": 27552,
+          "navigationMs": 781,
+          "save": {
+            "stars": 2,
+            "petals": 50,
+            "bakery": 1
+          }
+        }
+      ],
+      "checks": {
+        "dragMovedRight": true,
+        "keyboardFocusInPause": true,
+        "heldMuteStable": true,
+        "secondMuteRestores": true,
+        "modifiedMuteIgnored": true,
+        "keyboardSteer": true,
+        "cleared": true,
+        "bakeryAndWalletSurvived": true,
+        "noPageScroll": true
+      },
+      "hosts": [
+        "127.0.0.1",
+        "sdk.crazygames.com"
+      ],
+      "errors": [],
+      "sdkAtResult": {
+        "available": true,
+        "dataSave": true
+      }
+    }
+  ]
+}

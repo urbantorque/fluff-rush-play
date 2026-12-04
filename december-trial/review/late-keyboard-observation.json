@@ -1,0 +1,50 @@
+{
+  "kind": "fork",
+  "label": "final",
+  "input": "keyboard",
+  "route": "cross",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "browser": "141.0.7390.37",
+  "method": "Scripted native events, normal-speed game clock. Dock only uses autopilot for the campaign approach and finish.",
+  "events": [
+    {
+      "event": "Wake",
+      "seconds": 23.5,
+      "x": 0,
+      "d": 7,
+      "count": 1,
+      "fig": 0,
+      "rows": [],
+      "level": "L1"
+    },
+    {
+      "event": "First gate",
+      "seconds": 28.218,
+      "x": 132,
+      "d": 1041,
+      "count": 6,
+      "fig": 0,
+      "rows": [
+        5
+      ],
+      "level": "L1"
+    },
+    {
+      "event": "Passed Fig",
+      "seconds": 29.892,
+      "x": -132,
+      "d": 1305,
+      "count": 9,
+      "fig": 0,
+      "rows": [
+        5
+      ],
+      "level": "L1"
+    }
+  ],
+  "errors": [],
+  "failure": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n0 !== 1\n"
+}

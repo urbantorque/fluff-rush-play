@@ -1,0 +1,151 @@
+{
+  "kind": "dock",
+  "label": "candidate",
+  "input": "touch",
+  "route": "split",
+  "viewport": {
+    "width": 393,
+    "height": 852
+  },
+  "browser": "141.0.7390.37",
+  "method": "Scripted native events, normal-speed game clock. Dock only uses autopilot for the campaign approach and finish.",
+  "events": [
+    {
+      "event": "Wake",
+      "seconds": 1.725,
+      "x": 0,
+      "d": 0,
+      "count": 1,
+      "fig": 0,
+      "rows": [],
+      "level": "L1"
+    },
+    {
+      "event": "Earned Bakery and unlocked second road",
+      "seconds": 24.479,
+      "petals": 25,
+      "bakery": 1,
+      "hat": null,
+      "owned": [
+        "beret"
+      ],
+      "leaders": [
+        "pip"
+      ],
+      "first": 1
+    },
+    {
+      "event": "Wake",
+      "seconds": 25.684,
+      "x": 0,
+      "d": 73,
+      "count": 8,
+      "fig": 0,
+      "rows": [],
+      "level": "L2"
+    },
+    {
+      "event": "Crowded campaign crossing",
+      "seconds": 38.129,
+      "x": -132,
+      "d": 3061,
+      "count": 29,
+      "fig": 0,
+      "rows": [
+        16,
+        5
+      ],
+      "level": "L2"
+    },
+    {
+      "event": "At the dock",
+      "seconds": 61.693,
+      "petals": 230,
+      "bakery": 1,
+      "hat": null,
+      "owned": [
+        "beret"
+      ],
+      "leaders": [
+        "pip",
+        "tambo"
+      ],
+      "stars": 1,
+      "plays": 1,
+      "dock": {
+        "incoming": 29,
+        "left": 29,
+        "pads": 9,
+        "lead": 539,
+        "x": -59.84533618622545,
+        "cooling": 0,
+        "time": 10.858333333333357,
+        "firstXUsed": false,
+        "leader": "pip",
+        "best": 9
+      },
+      "first": 1
+    },
+    {
+      "event": "Practice result",
+      "seconds": 72.374,
+      "petals": 230,
+      "bakery": 1,
+      "hat": null,
+      "owned": [
+        "beret"
+      ],
+      "leaders": [
+        "pip",
+        "tambo"
+      ],
+      "stars": 1,
+      "plays": 1,
+      "dock": {
+        "incoming": 29,
+        "left": 29,
+        "pads": 9,
+        "lead": 539,
+        "x": -59.84533618622545,
+        "cooling": 0,
+        "time": 10.858333333333357,
+        "firstXUsed": false,
+        "leader": "pip",
+        "best": 0
+      },
+      "first": 1
+    },
+    {
+      "event": "Returning rider and pin saved",
+      "seconds": 74.4,
+      "petals": 230,
+      "bakery": 1,
+      "hat": null,
+      "owned": [
+        "beret"
+      ],
+      "leaders": [
+        "pip",
+        "tambo"
+      ],
+      "stars": 1,
+      "plays": 1,
+      "dock": {
+        "incoming": 29,
+        "left": 29,
+        "pads": 9,
+        "lead": 539,
+        "x": -59.84533618622545,
+        "cooling": 0,
+        "time": 10.858333333333357,
+        "firstXUsed": false,
+        "leader": "pip",
+        "best": 0
+      },
+      "first": 1,
+      "pin": "wardrobe:pattern:rivercoat"
+    }
+  ],
+  "errors": [],
+  "passed": true
+}
