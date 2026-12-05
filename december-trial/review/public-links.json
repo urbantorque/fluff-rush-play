@@ -7,32 +7,32 @@
       "previous": null,
       "edition": "basic",
       "level": "L1",
-      "gate": 805,
-      "figDistance": 1520
+      "figDistance": 1520,
+      "gate": 805
     },
     {
       "arm": "b",
       "previous": null,
       "edition": "basic",
       "level": "L1",
-      "gate": 805,
-      "figDistance": 1060
+      "figDistance": 1060,
+      "gate": 805
     },
     {
       "arm": "a",
       "previous": "a",
       "edition": "basic",
       "level": "L1",
-      "gate": 805,
-      "figDistance": 1520
+      "figDistance": 1520,
+      "gate": 805
     },
     {
       "arm": "b",
       "previous": "b",
       "edition": "basic",
       "level": "L1",
-      "gate": 805,
-      "figDistance": 1060
+      "figDistance": 1060,
+      "gate": 805
     }
   ]
 }

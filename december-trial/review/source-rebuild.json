@@ -1,6 +1,6 @@
 {
-  "sourceCommit": "425ae97c46d4e0f3a0e205acf7fd32542094daa6",
-  "method": "Built web and Basic from a clean extraction of committed build inputs. Verified all archive bytes against the clean build and compared every distributed file to the build used in the native playthroughs.",
+  "sourceCommit": "9ce43bf56ab0d7d4f28805137cdb1141da46492b",
+  "method": "Rebuilt committed inputs and compared every archived path to its clean build and to the corresponding recorded build. Text-only line ending differences are listed.",
   "editions": {
     "basic": {
       "allArchiveFilesIdenticalToCleanBuild": true,
@@ -20,11 +20,11 @@
       "identicalToRecordedBuild": 61,
       "newlineOnly": [
         "favicon.svg",
+        "manifest.webmanifest",
         "licenses/alegreya-OFL.txt",
         "licenses/fredoka-OFL.txt",
         "licenses/mochiy-pop-one-OFL.txt",
-        "licenses/nunito-OFL.txt",
-        "manifest.webmanifest"
+        "licenses/nunito-OFL.txt"
       ]
     }
   }

@@ -12,7 +12,7 @@
   "events": [
     {
       "event": "Wake",
-      "seconds": 1.725,
+      "seconds": 1.432,
       "x": 0,
       "d": 0,
       "count": 1,
@@ -22,7 +22,7 @@
     },
     {
       "event": "Earned Bakery and unlocked second road",
-      "seconds": 24.479,
+      "seconds": 27.373,
       "petals": 25,
       "bakery": 1,
       "hat": null,
@@ -36,9 +36,9 @@
     },
     {
       "event": "Wake",
-      "seconds": 25.684,
+      "seconds": 33.159,
       "x": 0,
-      "d": 73,
+      "d": 751,
       "count": 8,
       "fig": 0,
       "rows": [],
@@ -46,9 +46,9 @@
     },
     {
       "event": "Crowded campaign crossing",
-      "seconds": 38.129,
+      "seconds": 42.713,
       "x": -132,
-      "d": 3061,
+      "d": 3055,
       "count": 29,
       "fig": 0,
       "rows": [
@@ -59,8 +59,8 @@
     },
     {
       "event": "At the dock",
-      "seconds": 61.693,
-      "petals": 230,
+      "seconds": 66.468,
+      "petals": 150,
       "bakery": 1,
       "hat": null,
       "owned": [
@@ -77,7 +77,7 @@
         "left": 29,
         "pads": 9,
         "lead": 539,
-        "x": -59.84533618622545,
+        "x": -12.902452896234376,
         "cooling": 0,
         "time": 10.858333333333357,
         "firstXUsed": false,
@@ -88,8 +88,8 @@
     },
     {
       "event": "Practice result",
-      "seconds": 72.374,
-      "petals": 230,
+      "seconds": 76.789,
+      "petals": 150,
       "bakery": 1,
       "hat": null,
       "owned": [
@@ -106,7 +106,7 @@
         "left": 29,
         "pads": 9,
         "lead": 539,
-        "x": -59.84533618622545,
+        "x": -12.902452896234376,
         "cooling": 0,
         "time": 10.858333333333357,
         "firstXUsed": false,
@@ -117,8 +117,8 @@
     },
     {
       "event": "Returning rider and pin saved",
-      "seconds": 74.4,
-      "petals": 230,
+      "seconds": 80.377,
+      "petals": 150,
       "bakery": 1,
       "hat": null,
       "owned": [
@@ -135,7 +135,7 @@
         "left": 29,
         "pads": 9,
         "lead": 539,
-        "x": -59.84533618622545,
+        "x": -12.902452896234376,
         "cooling": 0,
         "time": 10.858333333333357,
         "firstXUsed": false,

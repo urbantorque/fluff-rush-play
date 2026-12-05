@@ -2,14 +2,14 @@
   "controlSHA256": "88ff3ddf80c41efe54209a584c6e219c4a8402c2f4dd7b5ba1675eaff828da8a",
   "editions": {
     "fluff-rush-crazygames-basic-0.1.0.zip": {
-      "bytes": 1228700,
+      "bytes": 1228751,
       "files": 65,
-      "sha256": "ccba9c6a5e6d983194f910336823862a7aa837ab5991f2b2d0ab950d30941a6f"
+      "sha256": "3efb744025d575ff5d914cda75df6487fc35f4df57277dc2d97c2b59682841c9"
     },
     "fluff-rush-web.zip": {
-      "bytes": 2414425,
+      "bytes": 2414467,
       "files": 67,
-      "sha256": "55eddb6bb52fe2ccea384e04adb33a0c7a127e8a62ae94a7049fc1c2f7d9715d"
+      "sha256": "0d8b691d41203f9883695b848046f07790313905167b11423364df0c5e24b312"
     }
   }
 }

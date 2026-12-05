@@ -12,7 +12,7 @@
   "events": [
     {
       "event": "Wake",
-      "seconds": 2.034,
+      "seconds": 1.387,
       "x": 0,
       "d": 0,
       "count": 1,
@@ -22,9 +22,9 @@
     },
     {
       "event": "First gate",
-      "seconds": 6.395,
+      "seconds": 6.029,
       "x": 132,
-      "d": 819,
+      "d": 815,
       "count": 10,
       "fig": 0,
       "rows": [
@@ -34,9 +34,9 @@
     },
     {
       "event": "Passed Fig",
-      "seconds": 7.818,
+      "seconds": 7.497,
       "x": -132,
-      "d": 1141,
+      "d": 1152,
       "count": 13,
       "fig": 1,
       "rows": [
@@ -46,7 +46,7 @@
     },
     {
       "event": "Road settled",
-      "seconds": 25.429,
+      "seconds": 25.745,
       "petals": 185,
       "bakery": 0,
       "hat": null,
@@ -58,7 +58,7 @@
     },
     {
       "event": "Bakery purchase survives reload",
-      "seconds": 27.036,
+      "seconds": 32.815,
       "petals": 85,
       "bakery": 1,
       "hat": null,

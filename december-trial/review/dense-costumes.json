@@ -1,0 +1,24 @@
+{
+  "method": "Visual fixtures on a 393 by 852 phone viewport. A seeded clock advances to the same final gate, then freezes at the sign for inspection. These images provide composition checks.",
+  "runs": [
+    {
+      "hat": "rivercoat",
+      "count": 44286,
+      "reducedMotion": false,
+      "lanes": [
+        "-800",
+        "+800"
+      ]
+    },
+    {
+      "hat": "auroramantle",
+      "count": 44286,
+      "reducedMotion": true,
+      "lanes": [
+        "-800",
+        "+800"
+      ]
+    }
+  ],
+  "errors": []
+}

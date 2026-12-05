@@ -1,0 +1,79 @@
+{
+  "browser": "158.0.8127.108",
+  "retest": true,
+  "method": "Candidate retest after the Garden message change. The separate submitted-build measurements use the same profile and harness. Installed Chrome, native clock, 393×659 touch emulation, two reported cores, Auto quality. Autopilot approaches the last two-lane gate. Touch takes over before the gate on a 4× slowed CPU. The CPU limit applies from navigation through the whole road, in three paired repetitions with alternating build order.",
+  "runs": [
+    {
+      "name": "basic",
+      "trial": 1,
+      "filmed": false,
+      "initialX": -75,
+      "chosenLane": 1,
+      "gateIndex": 10,
+      "count": 16666,
+      "secondsToGate": 1.8540476190466766,
+      "quality": "auto",
+      "dprAtGate": 1.5,
+      "low": true,
+      "actualLane": 1,
+      "gateOperation": {
+        "op": "+",
+        "v": 800
+      },
+      "responseMs": 14,
+      "atTouch": {
+        "secondsLeft": 1.754047619046635,
+        "x": -74.99999999999707,
+        "resolved": -1
+      }
+    },
+    {
+      "name": "basic",
+      "trial": 2,
+      "filmed": false,
+      "initialX": 65,
+      "chosenLane": 0,
+      "gateIndex": 10,
+      "count": 15466,
+      "secondsToGate": 1.554047619046552,
+      "quality": "auto",
+      "dprAtGate": 1.5,
+      "low": true,
+      "actualLane": 0,
+      "gateOperation": {
+        "op": "-",
+        "v": 800
+      },
+      "responseMs": 22,
+      "atTouch": {
+        "secondsLeft": 1.4207142857131632,
+        "x": 74.60955089713302,
+        "resolved": -1
+      }
+    },
+    {
+      "name": "basic",
+      "trial": 3,
+      "filmed": false,
+      "initialX": -75,
+      "chosenLane": 1,
+      "gateIndex": 10,
+      "count": 16666,
+      "secondsToGate": 1.8457142857133397,
+      "quality": "auto",
+      "dprAtGate": 1.5,
+      "low": true,
+      "actualLane": 1,
+      "gateOperation": {
+        "op": "+",
+        "v": 800
+      },
+      "responseMs": 8,
+      "atTouch": {
+        "secondsLeft": 1.7457142857132983,
+        "x": -74.99999999999767,
+        "resolved": -1
+      }
+    }
+  ]
+}
